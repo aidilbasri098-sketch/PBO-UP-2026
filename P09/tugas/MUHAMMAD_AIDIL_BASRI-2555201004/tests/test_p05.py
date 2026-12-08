@@ -149,7 +149,7 @@ def test_alat_keterangan() -> None:
 
 def test_alat_tani_tidak_dapat_diinstansiasi() -> None:
     with pytest.raises(TypeError):
-        AlatTani("TR-99", "Alat", 100_000)
+        AlatTani("TR-99", "Alat", 100_000)  # type: ignore[abstract]
 
 
 # Penyewa dan asosiasi Penyewa-Sewa

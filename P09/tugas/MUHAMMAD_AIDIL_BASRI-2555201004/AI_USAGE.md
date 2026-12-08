@@ -1,12 +1,13 @@
-# AI Usage — P07
 
-Saya menggunakan ChatGPT sebagai alat bantu selama pengerjaan praktikum P07.
+# AI Usage — P09
+
+Saya menggunakan ChatGPT sebagai alat bantu selama pengerjaan praktikum P09.
 
 AI digunakan untuk:
-- Memahami materi dan konsep P07.
+- Memahami konsep Abstract Base Class (ABC).
+- Memahami penggunaan Protocol dan Enum.
 - Mendapatkan saran dalam penulisan dan perbaikan kode.
-- Membantu mencari kesalahan program (debugging).
-- Memberikan panduan menjalankan pengujian seperti pytest, mypy, dan Ruff.
-- Membantu memahami Git dan proses pengumpulan tugas.
+- Membantu menganalisis kesalahan dari mypy dan pengujian.
+- Memberikan panduan menjalankan pytest, mypy, Ruff, dan Git.
 
-Saya tetap menjalankan program, memeriksa hasil pengujian, dan bertanggung jawab atas kode akhir yang dikumpulkan.
+Saya tetap memeriksa, menjalankan, dan menguji kode secara mandiri. Keputusan akhir atas kode yang dikumpulkan menjadi tanggung jawab saya.

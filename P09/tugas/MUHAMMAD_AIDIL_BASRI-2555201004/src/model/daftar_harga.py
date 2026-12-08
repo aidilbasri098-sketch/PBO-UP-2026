@@ -1,13 +1,15 @@
 
 """Mengelola daftar harga berbagai objek yang dapat disewakan."""
 
+from collections.abc import Sequence
+
 from src.model.sewaan import Sewaan
 
 
 class DaftarHarga:
     """Menyediakan perhitungan dan informasi daftar harga sewa."""
 
-    def __init__(self, alat: list[Sewaan]) -> None:
+    def __init__(self, alat: Sequence[Sewaan]) -> None:
         if not alat:
             raise ValueError(
                 "daftar harga tidak dapat disusun dari daftar kosong"
